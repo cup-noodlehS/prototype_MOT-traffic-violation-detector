@@ -1,0 +1,44 @@
+fps_override: null
+homography:
+  image_points:
+  - - 116
+    - 426
+  - - 302
+    - 416
+  - - 269
+    - 277
+  - - 141
+    - 282
+  world_points:
+  - - 0
+    - 0
+  - - 3.5
+    - 0
+  - - 3.5
+    - 10
+  - - 0
+    - 10
+truck_bus_lane_polygon:
+- - 108
+  - 477
+- - 193
+  - 4
+- - 211
+  - 2
+- - 305
+  - 479
+violation:
+  dwell_frames: 10
+  classes_truck_ok:
+  - truck
+  - bus
+speed:
+  smoothing: ema
+  ema_alpha: 0.2
+  min_pixels_per_sec: 3
+  report_every_n_frames: 3
+overlay:
+  draw_speed: true
+  draw_lane_rect: true
+  draw_track_ids: true
+  show_live_preview: true

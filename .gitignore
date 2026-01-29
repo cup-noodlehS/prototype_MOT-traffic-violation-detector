@@ -1,0 +1,23 @@
+venv/
+__pycache__/
+*.pyc
+
+# PDF and text docs
+*.pdf
+*.txt
+
+# Event logs
+events/logs/
+
+# Video files
+*.mp4
+*.avi
+
+# Model files
+*.h5
+*.weights
+*.pt
+*.pth
+*.onnx
+
+.archive/

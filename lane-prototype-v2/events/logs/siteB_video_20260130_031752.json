@@ -1,0 +1,130 @@
+{
+  "timestamp": "2026-01-30T03:17:52.538382",
+  "media": "footage/siteB/video.mp4",
+  "site_config": "footage/siteB/config.yaml",
+  "total_frames": 1318,
+  "fps": 30.0,
+  "violations": [
+    {
+      "event_id": "siteB_00000529_t1532",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 17633.333333333332,
+      "frame_num": 529,
+      "track_id": 1532,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 45.147091747453764
+    },
+    {
+      "event_id": "siteB_00000563_t1566",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 18766.666666666664,
+      "frame_num": 563,
+      "track_id": 1566,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 27.142328852542164
+    },
+    {
+      "event_id": "siteB_00000574_t1582",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 19133.333333333332,
+      "frame_num": 574,
+      "track_id": 1582,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 36.0563148215875
+    },
+    {
+      "event_id": "siteB_00000587_t1603",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 19566.666666666668,
+      "frame_num": 587,
+      "track_id": 1603,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 17.661664269486153
+    },
+    {
+      "event_id": "siteB_00000604_t1636",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 20133.333333333332,
+      "frame_num": 604,
+      "track_id": 1636,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 46.108666973248496
+    },
+    {
+      "event_id": "siteB_00000695_t1906",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 23166.666666666668,
+      "frame_num": 695,
+      "track_id": 1906,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 50.291889415415504
+    },
+    {
+      "event_id": "siteB_00000724_t2022",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 24133.333333333332,
+      "frame_num": 724,
+      "track_id": 2022,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 39.144348325723776
+    },
+    {
+      "event_id": "siteB_00000782_t2213",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 26066.666666666668,
+      "frame_num": 782,
+      "track_id": 2213,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 62.11917892932376
+    },
+    {
+      "event_id": "siteB_00000808_t2279",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 26933.333333333332,
+      "frame_num": 808,
+      "track_id": 2279,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 74.77319458604119
+    },
+    {
+      "event_id": "siteB_00001120_t3574",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 37333.333333333336,
+      "frame_num": 1120,
+      "track_id": 3574,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 32.42017669395348
+    },
+    {
+      "event_id": "siteB_00001145_t3680",
+      "media": "footage/siteB/video.mp4",
+      "timestamp_ms": 38166.666666666664,
+      "frame_num": 1145,
+      "track_id": 3680,
+      "class": "motorcycle",
+      "violation": "TRUCK_BUS_LANE",
+      "dwell_frames": 10,
+      "speed_kph": 47.34659211553142
+    }
+  ]
+}

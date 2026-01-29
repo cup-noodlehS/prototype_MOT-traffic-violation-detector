@@ -1,0 +1,8 @@
+track_thresh: 0.6
+track_buffer: 30
+match_thresh: 0.8
+fuzzy_enabled: true
+fuzzy_weight: 0.6
+allow_class_mismatch: true
+motion_scale: 2.0
+
