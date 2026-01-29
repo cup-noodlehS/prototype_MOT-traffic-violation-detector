@@ -21,3 +21,4 @@ events/logs/
 *.onnx
 
 .archive/
+.claude/
